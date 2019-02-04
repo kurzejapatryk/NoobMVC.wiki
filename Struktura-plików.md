@@ -1,0 +1,46 @@
+# Struktura plików
+```
+- /
+  - Configs/
+    - Database.php
+    - Debuging.php
+    - Init.php
+    - Locale.php
+    - System.php
+    - index.php
+  - Controllers/
+    - ErrorPages.class.php
+    - Home.class.php
+    - index.php
+  - Core/
+    - Db.class.php
+    - Debuging.class.php
+    - Model.class.php
+    - Response.class.php
+    - Tables.class.php
+    - Validation.class.php
+    - index.php
+  - Language/
+    - en.php
+    - pl.php
+    - index.php
+  - Models/
+    - index.php
+  - vendor/
+    - ...
+    - autoload.php
+  - Views/
+    - ErrorPages/
+      - 404.tpl
+      - 500.tpl
+      - index.php
+    - Hello.tpl
+    - index.php
+  - .htaccess
+  - composer.json
+  - composer.lock
+  - helpers.php
+  - index.php
+  - LICENSE
+  - README.md
+```

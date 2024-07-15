@@ -22,3 +22,8 @@ After completing the configuration, you can automatically create tables in the d
 ```bash
 php noob.php -i
 ```
+Alternatively, you can use the command:
+```bash
+php noob.php -ipassword123
+```
+This command will create the tables and add a user with the username "admin" and the password "password123" with administrator privileges.

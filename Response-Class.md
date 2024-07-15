@@ -6,28 +6,28 @@ The Response class in NoobMVC is essential for managing and rendering views, han
 
 # Methods
 
-## `assign(string $name, string $value) : void`
+## .assign(string $name, string $value) : void
 * Description: Adds variables to the view template.
 * Parameters:
 ** $name (string): Variable name in the view template.
 ** $value (string): Variable value in the view template.
 
-## `getData() : array`
+## .getData() : array
 * Description: Retrieves the data array containing application-wide variables.
 * Returns: Array containing application settings and other data.
 
-## `displayPage(string $view) : void`
+## .displayPage(string $view) : void`=
 * Description: Displays the specified view template.
 * Parameters:
 ** $view (string): View file path relative to the Views directory.
 
-## `getPage(string $view) : string`
+## .getPage(string $view) : string
 * Description: Returns the view template as an HTML string.
 * Parameters:
 ** $view (string): View file path relative to the Views directory.
 * Returns: HTML string of the rendered view template.
 
-## `redirect(string $location) : void`
+## ::redirect(string $location) : void
 * Description: Redirects the user to the specified location using HTTP header.
 * Parameters:
 ** $location (string): URL to redirect to.

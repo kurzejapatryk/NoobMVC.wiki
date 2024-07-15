@@ -17,3 +17,8 @@ Application settings are located in the Configs directory. Each file is responsi
 4. Locale.php - Language, date, and time settings.
 5. Mailer.php - Email server settings for sending emails.
 6. System.php - Application address, version, and access paths settings.
+
+After completing the configuration, you can automatically create tables in the database using the command:
+```bash
+php noob.php -i
+```

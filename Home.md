@@ -1,5 +1,2 @@
-# SphereFramework
-
-## Prosty i lekki
-SphereFramework dla PHP
-Szybki i lekki framework dla prostych aplikacji i początkujących programistów PHP.
+# NoobMVC
+NoobMVC is a simple MVC framework created for beginner PHP developers. The main goal is to achieve maximum simplicity. The project was created in 2017 as a learning exercise and I decided to share it. It allows you to quickly create simple applications and get familiar with the OOP and MVC concepts. I do not recommend using it for professional purposes, if you do, you do it at your own risk!
